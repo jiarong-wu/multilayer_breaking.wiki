@@ -1,4 +1,5 @@
-## Field allocation (general) 
+# Field allocation 
+## General concepts
 One can declare automatic variables with 
 ```
 scalar a[];
